@@ -5,7 +5,7 @@ Make an small webapp that:
 
 The premises that must be covered are:
 
-1. Create a > Hellow world webapp with Python. 
+1. Create a > Hellowworld webapp with Python. 
 1. Publish the web in a AWS microserver.
 1. Use Github to maintain the code.
 
