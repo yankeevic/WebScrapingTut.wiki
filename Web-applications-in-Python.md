@@ -1,6 +1,4 @@
 to look => http://docs.python-guide.org/en/latest/scenarios/web/
-
-
 # WSGI
 The Web Server Gateway Interface (or “WSGI” for short) is a standard interface between web servers and Python web application frameworks. By standardizing behavior and communication between web servers and Python web frameworks, WSGI makes it possible to write portable Python web code that can be deployed in any WSGI-compliant web server. WSGI is documented in PEP 3333.
 
@@ -8,11 +6,11 @@ The Web Server Gateway Interface (or “WSGI” for short) is a standard interfa
 
 Broadly speaking, a web framework consists of a set of libraries and a main handler within which you can build custom code to implement a web application (i.e. an interactive web site). Most web frameworks include patterns and utilities to accomplish at least the following:
 
-URL Routing
+URL Routing  
     Matches an incoming HTTP request to a particular piece of Python code to be invoked
-Request and Response Objects
+Request and Response Objects  
     Encapsulate the information received from or sent to a user’s browser
-Template Engine
+Template Engine  
     Allows for separating Python code implementing an application’s logic from the HTML (or other) output that it produces
-Development Web Server
+Development Web Server  
     Runs an HTTP server on development machines to enable rapid development; often automatically reloads server-side code when files are updated 
